@@ -1,0 +1,6 @@
+The UPDATE statement conflicted with the FOREIGN KEY constraint "FK_Books_BookCategories_CategoryId". The conflict occurred in database "LMSDBTest", table "dbo.BookCategories", column 'Id'.
+The UPDATE statement conflicted with the FOREIGN KEY constraint "FK_Books_BookCategories_CategoryId". The conflict occurred in database "LMSDBTest", table "dbo.BookCategories", column 'Id'.
+The UPDATE statement conflicted with the FOREIGN KEY constraint "FK_Books_BookCategories_CategoryId". The conflict occurred in database "LMSDBTest", table "dbo.BookCategories", column 'Id'.
+The UPDATE statement conflicted with the FOREIGN KEY constraint "FK_Books_BookCategories_CategoryId". The conflict occurred in database "LMSDBTest", table "dbo.BookCategories", column 'Id'.
+The UPDATE statement conflicted with the FOREIGN KEY constraint "FK_Books_BookCategories_CategoryId". The conflict occurred in database "LMSDBTest", table "dbo.BookCategories", column 'Id'.
+Cannot insert the value NULL into column 'Description', table 'LMSDBTest.dbo.BookCategories'; column does not allow nulls. INSERT fails.

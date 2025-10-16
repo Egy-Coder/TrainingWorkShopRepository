@@ -1,0 +1,14 @@
+D:\Rounds\CLS\Offline\Back End\ASP .Net Core\Session_ 4\TrainingWorkshop\LMS.DAL\bin\Release\net8.0\LMS.DAL.deps.json
+D:\Rounds\CLS\Offline\Back End\ASP .Net Core\Session_ 4\TrainingWorkshop\LMS.DAL\bin\Release\net8.0\LMS.DAL.runtimeconfig.json
+D:\Rounds\CLS\Offline\Back End\ASP .Net Core\Session_ 4\TrainingWorkshop\LMS.DAL\bin\Release\net8.0\LMS.DAL.dll
+D:\Rounds\CLS\Offline\Back End\ASP .Net Core\Session_ 4\TrainingWorkshop\LMS.DAL\bin\Release\net8.0\LMS.DAL.pdb
+D:\Rounds\CLS\Offline\Back End\ASP .Net Core\Session_ 4\TrainingWorkshop\LMS.DAL\obj\Release\net8.0\LMS.DAL.csproj.AssemblyReference.cache
+D:\Rounds\CLS\Offline\Back End\ASP .Net Core\Session_ 4\TrainingWorkshop\LMS.DAL\obj\Release\net8.0\LMS.DAL.GeneratedMSBuildEditorConfig.editorconfig
+D:\Rounds\CLS\Offline\Back End\ASP .Net Core\Session_ 4\TrainingWorkshop\LMS.DAL\obj\Release\net8.0\LMS.DAL.AssemblyInfoInputs.cache
+D:\Rounds\CLS\Offline\Back End\ASP .Net Core\Session_ 4\TrainingWorkshop\LMS.DAL\obj\Release\net8.0\LMS.DAL.AssemblyInfo.cs
+D:\Rounds\CLS\Offline\Back End\ASP .Net Core\Session_ 4\TrainingWorkshop\LMS.DAL\obj\Release\net8.0\LMS.DAL.csproj.CoreCompileInputs.cache
+D:\Rounds\CLS\Offline\Back End\ASP .Net Core\Session_ 4\TrainingWorkshop\LMS.DAL\obj\Release\net8.0\LMS.DAL.dll
+D:\Rounds\CLS\Offline\Back End\ASP .Net Core\Session_ 4\TrainingWorkshop\LMS.DAL\obj\Release\net8.0\refint\LMS.DAL.dll
+D:\Rounds\CLS\Offline\Back End\ASP .Net Core\Session_ 4\TrainingWorkshop\LMS.DAL\obj\Release\net8.0\LMS.DAL.pdb
+D:\Rounds\CLS\Offline\Back End\ASP .Net Core\Session_ 4\TrainingWorkshop\LMS.DAL\obj\Release\net8.0\LMS.DAL.genruntimeconfig.cache
+D:\Rounds\CLS\Offline\Back End\ASP .Net Core\Session_ 4\TrainingWorkshop\LMS.DAL\obj\Release\net8.0\ref\LMS.DAL.dll

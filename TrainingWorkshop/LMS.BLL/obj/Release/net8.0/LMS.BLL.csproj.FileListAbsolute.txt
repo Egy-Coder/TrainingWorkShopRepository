@@ -1,0 +1,15 @@
+D:\Rounds\CLS\Offline\Back End\ASP .Net Core\Session_ 4\TrainingWorkshop\LMS.BLL\bin\Release\net8.0\LMS.BLL.deps.json
+D:\Rounds\CLS\Offline\Back End\ASP .Net Core\Session_ 4\TrainingWorkshop\LMS.BLL\bin\Release\net8.0\LMS.BLL.dll
+D:\Rounds\CLS\Offline\Back End\ASP .Net Core\Session_ 4\TrainingWorkshop\LMS.BLL\bin\Release\net8.0\LMS.BLL.pdb
+D:\Rounds\CLS\Offline\Back End\ASP .Net Core\Session_ 4\TrainingWorkshop\LMS.BLL\bin\Release\net8.0\LMS.DAL.dll
+D:\Rounds\CLS\Offline\Back End\ASP .Net Core\Session_ 4\TrainingWorkshop\LMS.BLL\bin\Release\net8.0\LMS.DAL.pdb
+D:\Rounds\CLS\Offline\Back End\ASP .Net Core\Session_ 4\TrainingWorkshop\LMS.BLL\obj\Release\net8.0\LMS.BLL.csproj.AssemblyReference.cache
+D:\Rounds\CLS\Offline\Back End\ASP .Net Core\Session_ 4\TrainingWorkshop\LMS.BLL\obj\Release\net8.0\LMS.BLL.GeneratedMSBuildEditorConfig.editorconfig
+D:\Rounds\CLS\Offline\Back End\ASP .Net Core\Session_ 4\TrainingWorkshop\LMS.BLL\obj\Release\net8.0\LMS.BLL.AssemblyInfoInputs.cache
+D:\Rounds\CLS\Offline\Back End\ASP .Net Core\Session_ 4\TrainingWorkshop\LMS.BLL\obj\Release\net8.0\LMS.BLL.AssemblyInfo.cs
+D:\Rounds\CLS\Offline\Back End\ASP .Net Core\Session_ 4\TrainingWorkshop\LMS.BLL\obj\Release\net8.0\LMS.BLL.csproj.CoreCompileInputs.cache
+D:\Rounds\CLS\Offline\Back End\ASP .Net Core\Session_ 4\TrainingWorkshop\LMS.BLL\obj\Release\net8.0\LMS.BLL.csproj.Up2Date
+D:\Rounds\CLS\Offline\Back End\ASP .Net Core\Session_ 4\TrainingWorkshop\LMS.BLL\obj\Release\net8.0\LMS.BLL.dll
+D:\Rounds\CLS\Offline\Back End\ASP .Net Core\Session_ 4\TrainingWorkshop\LMS.BLL\obj\Release\net8.0\refint\LMS.BLL.dll
+D:\Rounds\CLS\Offline\Back End\ASP .Net Core\Session_ 4\TrainingWorkshop\LMS.BLL\obj\Release\net8.0\LMS.BLL.pdb
+D:\Rounds\CLS\Offline\Back End\ASP .Net Core\Session_ 4\TrainingWorkshop\LMS.BLL\obj\Release\net8.0\ref\LMS.BLL.dll

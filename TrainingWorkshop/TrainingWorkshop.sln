@@ -1,0 +1,37 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36429.23 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LMS.Portal", "LMS.Portal\LMS.Portal.csproj", "{72D8E02A-DE38-48E1-938F-6C4204AC3B21}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LMS.DAL", "LMS.DAL\LMS.DAL.csproj", "{FF6890F0-83CD-472B-BD1A-05A888FF3C13}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LMS.BLL", "LMS.BLL\LMS.BLL.csproj", "{EF914645-15D9-45E3-8AF6-48633E45FFDC}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{72D8E02A-DE38-48E1-938F-6C4204AC3B21}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{72D8E02A-DE38-48E1-938F-6C4204AC3B21}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{72D8E02A-DE38-48E1-938F-6C4204AC3B21}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{72D8E02A-DE38-48E1-938F-6C4204AC3B21}.Release|Any CPU.Build.0 = Release|Any CPU
+		{FF6890F0-83CD-472B-BD1A-05A888FF3C13}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FF6890F0-83CD-472B-BD1A-05A888FF3C13}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FF6890F0-83CD-472B-BD1A-05A888FF3C13}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FF6890F0-83CD-472B-BD1A-05A888FF3C13}.Release|Any CPU.Build.0 = Release|Any CPU
+		{EF914645-15D9-45E3-8AF6-48633E45FFDC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EF914645-15D9-45E3-8AF6-48633E45FFDC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EF914645-15D9-45E3-8AF6-48633E45FFDC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EF914645-15D9-45E3-8AF6-48633E45FFDC}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {8DC1D652-E3C2-4AA8-8A5E-C900659D1017}
+	EndGlobalSection
+EndGlobal

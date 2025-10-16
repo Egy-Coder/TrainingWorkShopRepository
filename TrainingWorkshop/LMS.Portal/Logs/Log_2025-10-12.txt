@@ -1,0 +1,2 @@
+Cannot insert explicit value for identity column in table 'BookCategories' when IDENTITY_INSERT is set to OFF.
+Cannot insert explicit value for identity column in table 'BookCategories' when IDENTITY_INSERT is set to OFF.

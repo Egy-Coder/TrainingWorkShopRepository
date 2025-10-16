@@ -1,0 +1,68 @@
+﻿@model BookDTO
+
+
+@{
+    ViewBag.Title = "Book Details";
+}
+
+<!-- Content Wrapper. Contains page content -->
+<div class="content-wrapper">
+    <!-- Content Header (Page header) -->
+    <div class="content-header">
+        <div class="container-fluid">
+            <div class="row mb-2">
+                <div class="col-sm-6">
+                    <h1 class="m-0">Details for : @Model.Title </h1>
+                </div><!-- /.col -->
+                <div class="col-sm-6">
+                    <ol class="breadcrumb float-sm-right">
+                        <li class="breadcrumb-item"><a href="#">Books Card</a></li>
+                        <li class="breadcrumb-item active">Details</li>
+                    </ol>
+                </div><!-- /.col -->
+            </div><!-- /.row -->
+        </div><!-- /.container-fluid -->
+    </div>
+    <!-- /.content-header -->
+    <!-- Main content -->
+    <section class="content">
+        <div class="container-fluid">
+            <div class="row">
+                <div class="col-xl-12">
+                    <label>Book Cover</label>
+                    <img src="~/Photos/@Model.ImageName" height="100" width="100" />
+                </div>
+                <div class="col-xl-12">
+                    <label>Book Title</label>
+                    <input type="text" class="form-control" disabled asp-for="Title" />
+                </div>
+                <div class="col-xl-12">
+                    <label>Category</label>
+                    <input type="text" class="form-control" disabled asp-for="Category.Name" />
+                </div>
+                <div class="col-xl-12">
+                    <label>Author</label>
+                    <input type="text" class="form-control" disabled asp-for="Author" />
+                </div>
+                <div class="col-xl-12">
+                    <label>Rate</label>
+                    <input type="text" class="form-control" disabled asp-for="Rate" />
+                </div>
+            </div>
+
+            <center>
+
+                <a asp-controller="Book" asp-action="Index" class="btn btn-primary">Return</a>
+                <a asp-controller="Book" asp-action="Update" asp-route-id="@Model.Id" class="btn btn-success">Update</a>
+                <a asp-controller="Book" asp-action="Delete" asp-route-id="@Model.Id" class="btn btn-warning">Delete</a>
+
+            </center>
+
+
+
+
+        </div><!-- /.container-fluid -->
+    </section>
+    <!-- /.content -->
+</div>
+<!-- /.content-wrapper -->

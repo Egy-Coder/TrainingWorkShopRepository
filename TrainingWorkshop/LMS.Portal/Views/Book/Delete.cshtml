@@ -1,0 +1,78 @@
+﻿@model BookDTO
+
+@{
+    ViewBag.Title = "Delete";
+}
+
+
+@section JqueryValidation {
+    <script src="~/plugins/jquery-validation/jquery.validate.js"></script>
+    <script src="~/plugins/jquery-validation-unobtrusive/jquery.validate.unobtrusive.js"></script>
+}
+
+<!-- Content Wrapper. Contains page content -->
+<div class="content-wrapper">
+    <!-- Content Header (Page header) -->
+    <div class="content-header">
+        <div class="container-fluid">
+            <div class="row mb-2">
+                <div class="col-sm-6">
+                    <h1 class="m-0">Update Book</h1>
+                </div><!-- /.col -->
+                <div class="col-sm-6">
+                    <ol class="breadcrumb float-sm-right">
+                        <li class="breadcrumb-item"><a href="#">Book Card</a></li>
+                        <li class="breadcrumb-item active">Delete</li>
+                    </ol>
+                </div><!-- /.col -->
+            </div><!-- /.row -->
+        </div><!-- /.container-fluid -->
+    </div>
+    <!-- /.content-header -->
+    <!-- Main content -->
+    <section class="content">
+        <div class="container-fluid">
+            <form class="form-group" asp-controller="Book" asp-action="Delete" method="post">
+                <div class="row">
+
+                    <div class="col-xl-12">
+                        <label>Book Title</label>
+                        <input type="text" class="form-control" readonly asp-for="Title" />
+                    </div>
+
+                    <div class="col-xl-12">
+                        <label>Author</label>
+                        <input type="text" class="form-control" readonly asp-for="Author" />
+                    </div>
+
+                    <div class="col-xl-12">
+                        <label>Book Rate</label>
+                        <input type="text" class="form-control" readonly asp-for="Rate" />
+                    </div>
+
+                    <div class="col-xl-12">
+                        <label>Category</label>
+                        <select class="form-control" asp-for="CategoryId" asp-items="(SelectList)ViewBag.listOfCategories">
+                            <option>--select category--</option>
+                        </select>
+                    </div>
+
+                    <div class="col-xl-12">
+                        <div class="custom-control custom-switch">
+                            <input type="checkbox" class="custom-control-input" id="switch1" asp-for="IsActive">
+                            <label class="custom-control-label" for="switch1">Is Active</label>
+                        </div>
+                    </div>
+
+                </div>
+                <center>
+                    <input type="submit" value="Delete" class="btn btn-primary" />
+                    <input type="reset" value="Cancle" class="btn btn-warning" />
+                </center>
+
+            </form>
+        </div><!-- /.container-fluid -->
+    </section>
+    <!-- /.content -->
+</div>
+<!-- /.content-wrapper -->

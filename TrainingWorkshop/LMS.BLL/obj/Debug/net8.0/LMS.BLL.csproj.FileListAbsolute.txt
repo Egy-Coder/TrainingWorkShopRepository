@@ -1,0 +1,60 @@
+C:\Users\Eng. Ahmed Samir\source\repos\TrainingWorkshop\LMS.BLL\bin\Debug\net8.0\LMS.BLL.deps.json
+C:\Users\Eng. Ahmed Samir\source\repos\TrainingWorkshop\LMS.BLL\bin\Debug\net8.0\LMS.BLL.dll
+C:\Users\Eng. Ahmed Samir\source\repos\TrainingWorkshop\LMS.BLL\bin\Debug\net8.0\LMS.BLL.pdb
+C:\Users\Eng. Ahmed Samir\source\repos\TrainingWorkshop\LMS.BLL\bin\Debug\net8.0\LMS.DAL.dll
+C:\Users\Eng. Ahmed Samir\source\repos\TrainingWorkshop\LMS.BLL\bin\Debug\net8.0\LMS.DAL.pdb
+C:\Users\Eng. Ahmed Samir\source\repos\TrainingWorkshop\LMS.BLL\obj\Debug\net8.0\LMS.BLL.csproj.AssemblyReference.cache
+C:\Users\Eng. Ahmed Samir\source\repos\TrainingWorkshop\LMS.BLL\obj\Debug\net8.0\LMS.BLL.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Eng. Ahmed Samir\source\repos\TrainingWorkshop\LMS.BLL\obj\Debug\net8.0\LMS.BLL.AssemblyInfoInputs.cache
+C:\Users\Eng. Ahmed Samir\source\repos\TrainingWorkshop\LMS.BLL\obj\Debug\net8.0\LMS.BLL.AssemblyInfo.cs
+C:\Users\Eng. Ahmed Samir\source\repos\TrainingWorkshop\LMS.BLL\obj\Debug\net8.0\LMS.BLL.csproj.CoreCompileInputs.cache
+C:\Users\Eng. Ahmed Samir\source\repos\TrainingWorkshop\LMS.BLL\obj\Debug\net8.0\LMS.BLL.csproj.Up2Date
+C:\Users\Eng. Ahmed Samir\source\repos\TrainingWorkshop\LMS.BLL\obj\Debug\net8.0\LMS.BLL.dll
+C:\Users\Eng. Ahmed Samir\source\repos\TrainingWorkshop\LMS.BLL\obj\Debug\net8.0\refint\LMS.BLL.dll
+C:\Users\Eng. Ahmed Samir\source\repos\TrainingWorkshop\LMS.BLL\obj\Debug\net8.0\LMS.BLL.pdb
+C:\Users\Eng. Ahmed Samir\source\repos\TrainingWorkshop\LMS.BLL\obj\Debug\net8.0\ref\LMS.BLL.dll
+D:\Rounds\CLS\Offline\Back End\ASP .Net Core\Session_ 3\TrainingWorkshop\LMS.BLL\bin\Debug\net8.0\LMS.BLL.deps.json
+D:\Rounds\CLS\Offline\Back End\ASP .Net Core\Session_ 3\TrainingWorkshop\LMS.BLL\bin\Debug\net8.0\LMS.BLL.dll
+D:\Rounds\CLS\Offline\Back End\ASP .Net Core\Session_ 3\TrainingWorkshop\LMS.BLL\bin\Debug\net8.0\LMS.BLL.pdb
+D:\Rounds\CLS\Offline\Back End\ASP .Net Core\Session_ 3\TrainingWorkshop\LMS.BLL\bin\Debug\net8.0\LMS.DAL.dll
+D:\Rounds\CLS\Offline\Back End\ASP .Net Core\Session_ 3\TrainingWorkshop\LMS.BLL\bin\Debug\net8.0\LMS.DAL.pdb
+D:\Rounds\CLS\Offline\Back End\ASP .Net Core\Session_ 3\TrainingWorkshop\LMS.BLL\obj\Debug\net8.0\LMS.BLL.csproj.AssemblyReference.cache
+D:\Rounds\CLS\Offline\Back End\ASP .Net Core\Session_ 3\TrainingWorkshop\LMS.BLL\obj\Debug\net8.0\LMS.BLL.GeneratedMSBuildEditorConfig.editorconfig
+D:\Rounds\CLS\Offline\Back End\ASP .Net Core\Session_ 3\TrainingWorkshop\LMS.BLL\obj\Debug\net8.0\LMS.BLL.AssemblyInfoInputs.cache
+D:\Rounds\CLS\Offline\Back End\ASP .Net Core\Session_ 3\TrainingWorkshop\LMS.BLL\obj\Debug\net8.0\LMS.BLL.AssemblyInfo.cs
+D:\Rounds\CLS\Offline\Back End\ASP .Net Core\Session_ 3\TrainingWorkshop\LMS.BLL\obj\Debug\net8.0\LMS.BLL.csproj.CoreCompileInputs.cache
+D:\Rounds\CLS\Offline\Back End\ASP .Net Core\Session_ 3\TrainingWorkshop\LMS.BLL\obj\Debug\net8.0\LMS.BLL.csproj.Up2Date
+D:\Rounds\CLS\Offline\Back End\ASP .Net Core\Session_ 3\TrainingWorkshop\LMS.BLL\obj\Debug\net8.0\LMS.BLL.dll
+D:\Rounds\CLS\Offline\Back End\ASP .Net Core\Session_ 3\TrainingWorkshop\LMS.BLL\obj\Debug\net8.0\refint\LMS.BLL.dll
+D:\Rounds\CLS\Offline\Back End\ASP .Net Core\Session_ 3\TrainingWorkshop\LMS.BLL\obj\Debug\net8.0\LMS.BLL.pdb
+D:\Rounds\CLS\Offline\Back End\ASP .Net Core\Session_ 3\TrainingWorkshop\LMS.BLL\obj\Debug\net8.0\ref\LMS.BLL.dll
+D:\Rounds\CLS\Offline\Back End\ASP .Net Core\Session_ 4\TrainingWorkshop\LMS.BLL\bin\Debug\net8.0\LMS.BLL.deps.json
+D:\Rounds\CLS\Offline\Back End\ASP .Net Core\Session_ 4\TrainingWorkshop\LMS.BLL\bin\Debug\net8.0\LMS.BLL.dll
+D:\Rounds\CLS\Offline\Back End\ASP .Net Core\Session_ 4\TrainingWorkshop\LMS.BLL\bin\Debug\net8.0\LMS.BLL.pdb
+D:\Rounds\CLS\Offline\Back End\ASP .Net Core\Session_ 4\TrainingWorkshop\LMS.BLL\bin\Debug\net8.0\LMS.DAL.dll
+D:\Rounds\CLS\Offline\Back End\ASP .Net Core\Session_ 4\TrainingWorkshop\LMS.BLL\bin\Debug\net8.0\LMS.DAL.pdb
+D:\Rounds\CLS\Offline\Back End\ASP .Net Core\Session_ 4\TrainingWorkshop\LMS.BLL\obj\Debug\net8.0\LMS.BLL.csproj.AssemblyReference.cache
+D:\Rounds\CLS\Offline\Back End\ASP .Net Core\Session_ 4\TrainingWorkshop\LMS.BLL\obj\Debug\net8.0\LMS.BLL.GeneratedMSBuildEditorConfig.editorconfig
+D:\Rounds\CLS\Offline\Back End\ASP .Net Core\Session_ 4\TrainingWorkshop\LMS.BLL\obj\Debug\net8.0\LMS.BLL.AssemblyInfoInputs.cache
+D:\Rounds\CLS\Offline\Back End\ASP .Net Core\Session_ 4\TrainingWorkshop\LMS.BLL\obj\Debug\net8.0\LMS.BLL.AssemblyInfo.cs
+D:\Rounds\CLS\Offline\Back End\ASP .Net Core\Session_ 4\TrainingWorkshop\LMS.BLL\obj\Debug\net8.0\LMS.BLL.csproj.CoreCompileInputs.cache
+D:\Rounds\CLS\Offline\Back End\ASP .Net Core\Session_ 4\TrainingWorkshop\LMS.BLL\obj\Debug\net8.0\LMS.BLL.csproj.Up2Date
+D:\Rounds\CLS\Offline\Back End\ASP .Net Core\Session_ 4\TrainingWorkshop\LMS.BLL\obj\Debug\net8.0\LMS.BLL.dll
+D:\Rounds\CLS\Offline\Back End\ASP .Net Core\Session_ 4\TrainingWorkshop\LMS.BLL\obj\Debug\net8.0\refint\LMS.BLL.dll
+D:\Rounds\CLS\Offline\Back End\ASP .Net Core\Session_ 4\TrainingWorkshop\LMS.BLL\obj\Debug\net8.0\LMS.BLL.pdb
+D:\Rounds\CLS\Offline\Back End\ASP .Net Core\Session_ 4\TrainingWorkshop\LMS.BLL\obj\Debug\net8.0\ref\LMS.BLL.dll
+C:\Users\Eng. Ahmed Samir\Desktop\TrainingWorkshop\LMS.BLL\bin\Debug\net8.0\LMS.BLL.deps.json
+C:\Users\Eng. Ahmed Samir\Desktop\TrainingWorkshop\LMS.BLL\bin\Debug\net8.0\LMS.BLL.dll
+C:\Users\Eng. Ahmed Samir\Desktop\TrainingWorkshop\LMS.BLL\bin\Debug\net8.0\LMS.BLL.pdb
+C:\Users\Eng. Ahmed Samir\Desktop\TrainingWorkshop\LMS.BLL\bin\Debug\net8.0\LMS.DAL.dll
+C:\Users\Eng. Ahmed Samir\Desktop\TrainingWorkshop\LMS.BLL\bin\Debug\net8.0\LMS.DAL.pdb
+C:\Users\Eng. Ahmed Samir\Desktop\TrainingWorkshop\LMS.BLL\obj\Debug\net8.0\LMS.BLL.csproj.AssemblyReference.cache
+C:\Users\Eng. Ahmed Samir\Desktop\TrainingWorkshop\LMS.BLL\obj\Debug\net8.0\LMS.BLL.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Eng. Ahmed Samir\Desktop\TrainingWorkshop\LMS.BLL\obj\Debug\net8.0\LMS.BLL.AssemblyInfoInputs.cache
+C:\Users\Eng. Ahmed Samir\Desktop\TrainingWorkshop\LMS.BLL\obj\Debug\net8.0\LMS.BLL.AssemblyInfo.cs
+C:\Users\Eng. Ahmed Samir\Desktop\TrainingWorkshop\LMS.BLL\obj\Debug\net8.0\LMS.BLL.csproj.CoreCompileInputs.cache
+C:\Users\Eng. Ahmed Samir\Desktop\TrainingWorkshop\LMS.BLL\obj\Debug\net8.0\LMS.BLL.csproj.Up2Date
+C:\Users\Eng. Ahmed Samir\Desktop\TrainingWorkshop\LMS.BLL\obj\Debug\net8.0\LMS.BLL.dll
+C:\Users\Eng. Ahmed Samir\Desktop\TrainingWorkshop\LMS.BLL\obj\Debug\net8.0\refint\LMS.BLL.dll
+C:\Users\Eng. Ahmed Samir\Desktop\TrainingWorkshop\LMS.BLL\obj\Debug\net8.0\LMS.BLL.pdb
+C:\Users\Eng. Ahmed Samir\Desktop\TrainingWorkshop\LMS.BLL\obj\Debug\net8.0\ref\LMS.BLL.dll
